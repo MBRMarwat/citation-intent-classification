@@ -90,12 +90,3 @@ are ignored; the master style JSON is intentionally retained.
 
 See [docs/ATTRIBUTIONS.md](docs/ATTRIBUTIONS.md) for the distinction between
 training-time midpoint diagnostics and numerically verified attributions.
-
-## Dictionary and publication metadata
-
-`resources/ccro/dictionary.csv`, `ontology_mapping.csv`, and
-`dictionary_provenance.csv` are copied unchanged. Per-rule historical provenance
-is incomplete; no construction or independence claim is supplied by the code.
-Git attributes preserve raw file bytes, including dictionary line endings, so
-committing and checking out the source does not alter the frozen integrity hashes.
-No software or dictionary license has been assigned in this prepared folder.
