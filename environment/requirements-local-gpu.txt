@@ -1,0 +1,11 @@
+# Minimal versions recorded for the Windows/CUDA study environment.
+--extra-index-url https://download.pytorch.org/whl/cu118
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+transformers==4.57.6
+torch==2.2.2+cu118
+tomli==2.4.1; python_version < "3.11"

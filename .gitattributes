@@ -1,0 +1,3 @@
+# Frozen experiment identities hash raw file bytes, including line endings.
+# Disable automatic newline conversion while retaining normal text diffs.
+* -text

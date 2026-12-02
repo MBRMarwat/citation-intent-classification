@@ -1,0 +1,31 @@
+{
+  "font": "DejaVu Sans",
+  "figure_width_mm": 130.74304690743045,
+  "width_basis": "31 TeX picas: the current sn-jnl single-column text width",
+  "tick_font_pt": 8,
+  "axis_font_pt": 9,
+  "legend_font_pt": 8,
+  "panel_font_pt": 10,
+  "axis_line_pt": 0.8,
+  "data_line_pt": 1.2,
+  "marker_size_pt": 4.6,
+  "raster_dpi": 600,
+  "model_colors": {
+    "scibert": "#0072B2",
+    "concat_ccro": "#D55E00",
+    "gated_ccro": "#009E73",
+    "gated_lexical": "#7A5AA6"
+  },
+  "model_markers": {
+    "scibert": "o",
+    "concat_ccro": "s",
+    "gated_ccro": "D",
+    "gated_lexical": "^"
+  },
+  "grid": "major numerical-axis grid only, light grey",
+  "background": "white",
+  "vector_formats": [
+    "pdf",
+    "svg"
+  ]
+}

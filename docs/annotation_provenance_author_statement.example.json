@@ -1,0 +1,14 @@
+{
+  "source": "Replace with actual dataset annotation information; this is a schema example, not annotation evidence.",
+  "verification_status": "not supplied",
+  "annotators": {
+    "count": null,
+    "qualifications_as_reported": null,
+    "materials_available_to_annotators": [],
+    "disagreement_resolution": null
+  },
+  "agreement_statistics": {
+    "computed": false,
+    "reason": "Provide original independent annotation records before calculating agreement."
+  }
+}

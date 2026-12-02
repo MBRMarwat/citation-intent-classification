@@ -1,0 +1,612 @@
+﻿Trigger_ID,CCRO_Class,Sentiment_Polarity,Trigger_Phrase,Regex_Pattern,Rule_Type
+CCRO-INCORPORATE-001,Incorporate,Positive,adopt,(?<!\w)adopt(?!\w),literal
+CCRO-INCORPORATE-002,Incorporate,Positive,adopted,(?<!\w)adopted(?!\w),literal
+CCRO-INCORPORATE-003,Incorporate,Positive,adopts,(?<!\w)adopts(?!\w),literal
+CCRO-INCORPORATE-004,Incorporate,Positive,adopting,(?<!\w)adopting(?!\w),literal
+CCRO-INCORPORATE-005,Incorporate,Positive,integrate,(?<!\w)integrate(?!\w),literal
+CCRO-INCORPORATE-006,Incorporate,Positive,integrated,(?<!\w)integrated(?!\w),literal
+CCRO-INCORPORATE-007,Incorporate,Positive,integrates,(?<!\w)integrates(?!\w),literal
+CCRO-INCORPORATE-008,Incorporate,Positive,integrating,(?<!\w)integrating(?!\w),literal
+CCRO-INCORPORATE-009,Incorporate,Positive,incorporate,(?<!\w)incorporate(?!\w),literal
+CCRO-INCORPORATE-010,Incorporate,Positive,incorporated,(?<!\w)incorporated(?!\w),literal
+CCRO-INCORPORATE-011,Incorporate,Positive,incorporates,(?<!\w)incorporates(?!\w),literal
+CCRO-INCORPORATE-012,Incorporate,Positive,incorporating,(?<!\w)incorporating(?!\w),literal
+CCRO-INCORPORATE-013,Incorporate,Positive,employ,(?<!\w)employ(?!\w),literal
+CCRO-INCORPORATE-014,Incorporate,Positive,employed,(?<!\w)employed(?!\w),literal
+CCRO-INCORPORATE-015,Incorporate,Positive,employs,(?<!\w)employs(?!\w),literal
+CCRO-INCORPORATE-016,Incorporate,Positive,employing,(?<!\w)employing(?!\w),literal
+CCRO-INCORPORATE-017,Incorporate,Positive,make use of,(?<!\w)make\s+use\s+of(?!\w),literal
+CCRO-INCORPORATE-018,Incorporate,Positive,made use of,(?<!\w)made\s+use\s+of(?!\w),literal
+CCRO-INCORPORATE-019,Incorporate,Positive,use the method of,(?<!\w)use\s+the\s+method\s+of(?!\w),literal
+CCRO-INCORPORATE-020,Incorporate,Positive,used the method of,(?<!\w)used\s+the\s+method\s+of(?!\w),literal
+CCRO-INCORPORATE-021,Incorporate,Positive,apply the method of,(?<!\w)apply\s+the\s+method\s+of(?!\w),literal
+CCRO-INCORPORATE-022,Incorporate,Positive,applied the method of,(?<!\w)applied\s+the\s+method\s+of(?!\w),literal
+CCRO-INCORPORATE-023,Incorporate,Positive,implemented the approach of,(?<!\w)implemented\s+the\s+approach\s+of(?!\w),literal
+CCRO-INCORPORATE-024,Incorporate,Positive,reuse the code from,(?<!\w)reuse\s+the\s+code\s+from(?!\w),literal
+CCRO-EXTEND-001,Extend,Positive,builds upon,(?<!\w)builds\s+upon(?!\w),literal
+CCRO-EXTEND-002,Extend,Positive,build upon,(?<!\w)build\s+upon(?!\w),literal
+CCRO-EXTEND-003,Extend,Positive,built upon,(?<!\w)built\s+upon(?!\w),literal
+CCRO-EXTEND-004,Extend,Positive,building upon,(?<!\w)building\s+upon(?!\w),literal
+CCRO-EXTEND-005,Extend,Positive,builds on,(?<!\w)builds\s+on(?!\w),literal
+CCRO-EXTEND-006,Extend,Positive,build on,(?<!\w)build\s+on(?!\w),literal
+CCRO-EXTEND-007,Extend,Positive,built on,(?<!\w)built\s+on(?!\w),literal
+CCRO-EXTEND-008,Extend,Positive,building on,(?<!\w)building\s+on(?!\w),literal
+CCRO-EXTEND-009,Extend,Positive,extend the work of,(?<!\w)extend\s+the\s+work\s+of(?!\w),literal
+CCRO-EXTEND-010,Extend,Positive,extends the work of,(?<!\w)extends\s+the\s+work\s+of(?!\w),literal
+CCRO-EXTEND-011,Extend,Positive,extended the work of,(?<!\w)extended\s+the\s+work\s+of(?!\w),literal
+CCRO-EXTEND-012,Extend,Positive,extending the work of,(?<!\w)extending\s+the\s+work\s+of(?!\w),literal
+CCRO-EXTEND-013,Extend,Positive,an extension of,(?<!\w)an\s+extension\s+of(?!\w),literal
+CCRO-EXTEND-014,Extend,Positive,extension of prior work,(?<!\w)extension\s+of\s+prior\s+work(?!\w),literal
+CCRO-EXTEND-015,Extend,Positive,extend the approach of,(?<!\w)extend\s+the\s+approach\s+of(?!\w),literal
+CCRO-EXTEND-016,Extend,Positive,extend the method of,(?<!\w)extend\s+the\s+method\s+of(?!\w),literal
+CCRO-EXTEND-017,Extend,Positive,generalize the method of,(?<!\w)generalize\s+the\s+method\s+of(?!\w),literal
+CCRO-EXTEND-018,Extend,Positive,generalized the approach of,(?<!\w)generalized\s+the\s+approach\s+of(?!\w),literal
+CCRO-EXTEND-019,Extend,Positive,generalizes the framework of,(?<!\w)generalizes\s+the\s+framework\s+of(?!\w),literal
+CCRO-EXTEND-020,Extend,Positive,improve upon,(?<!\w)improve\s+upon(?!\w),literal
+CCRO-EXTEND-021,Extend,Positive,improves upon,(?<!\w)improves\s+upon(?!\w),literal
+CCRO-EXTEND-022,Extend,Positive,improved upon,(?<!\w)improved\s+upon(?!\w),literal
+CCRO-EXTEND-023,Extend,Positive,refining the approach of,(?<!\w)refining\s+the\s+approach\s+of(?!\w),literal
+CCRO-EXTEND-024,Extend,Positive,refine the approach of,(?<!\w)refine\s+the\s+approach\s+of(?!\w),literal
+CCRO-EXTEND-025,Extend,Positive,adapt the method of,(?<!\w)adapt\s+the\s+method\s+of(?!\w),literal
+CCRO-EXTEND-026,Extend,Positive,adapted the method of,(?<!\w)adapted\s+the\s+method\s+of(?!\w),literal
+CCRO-EXTEND-027,Extend,Positive,augment the framework of,(?<!\w)augment\s+the\s+framework\s+of(?!\w),literal
+CCRO-EXTEND-028,Extend,Positive,enhanced the approach of,(?<!\w)enhanced\s+the\s+approach\s+of(?!\w),literal
+CCRO-EXTEND-029,Extend,Positive,modified the algorithm of,(?<!\w)modified\s+the\s+algorithm\s+of(?!\w),literal
+CCRO-BASED_ON-001,Based on,Positive,based on,(?<!\w)based\s+on(?!\w),literal
+CCRO-BASED_ON-002,Based on,Positive,based upon,(?<!\w)based\s+upon(?!\w),literal
+CCRO-BASED_ON-003,Based on,Positive,grounded in,(?<!\w)grounded\s+in(?!\w),literal
+CCRO-BASED_ON-004,Based on,Positive,founded on,(?<!\w)founded\s+on(?!\w),literal
+CCRO-BASED_ON-005,Based on,Positive,inspired by,(?<!\w)inspired\s+by(?!\w),literal
+CCRO-BASED_ON-006,Based on,Positive,derived from,(?<!\w)derived\s+from(?!\w),literal
+CCRO-BASED_ON-007,Based on,Positive,motivated by,(?<!\w)motivated\s+by(?!\w),literal
+CCRO-BASED_ON-008,Based on,Positive,starting point for,(?<!\w)starting\s+point\s+for(?!\w),literal
+CCRO-BASED_ON-009,Based on,Positive,forms the basis of,(?<!\w)forms\s+the\s+basis\s+of(?!\w),literal
+CCRO-BASED_ON-010,Based on,Positive,served as the basis,(?<!\w)served\s+as\s+the\s+basis(?!\w),literal
+CCRO-BASED_ON-011,Based on,Positive,the basis for our,(?<!\w)the\s+basis\s+for\s+our(?!\w),literal
+CCRO-BASED_ON-012,Based on,Positive,as a foundation,(?<!\w)as\s+a\s+foundation(?!\w),literal
+CCRO-BASED_ON-013,Based on,Positive,as the foundation,(?<!\w)as\s+the\s+foundation(?!\w),literal
+CCRO-BASED_ON-014,Based on,Positive,foundation of our,(?<!\w)foundation\s+of\s+our(?!\w),literal
+CCRO-BASED_ON-015,Based on,Positive,following the framework of,(?<!\w)following\s+the\s+framework\s+of(?!\w),literal
+CCRO-BASED_ON-016,Based on,Positive,following the approach of,(?<!\w)following\s+the\s+approach\s+of(?!\w),literal
+CCRO-BASED_ON-017,Based on,Positive,following the method of,(?<!\w)following\s+the\s+method\s+of(?!\w),literal
+CCRO-BASED_ON-018,Based on,Positive,we follow the method,(?<!\w)we\s+follow\s+the\s+method(?!\w),literal
+CCRO-BASED_ON-019,Based on,Positive,we follow the approach,(?<!\w)we\s+follow\s+the\s+approach(?!\w),literal
+CCRO-BASED_ON-020,Based on,Positive,we build our model on,(?<!\w)we\s+build\s+our\s+model\s+on(?!\w),literal
+CCRO-BASED_ON-021,Based on,Positive,we use as a baseline,(?<!\w)we\s+use\s+as\s+a\s+baseline(?!\w),literal
+CCRO-BASED_ON-022,Based on,Positive,used as our baseline,(?<!\w)used\s+as\s+our\s+baseline(?!\w),literal
+CCRO-BASED_ON-023,Based on,Positive,baseline for our approach,(?<!\w)baseline\s+for\s+our\s+approach(?!\w),literal
+CCRO-BASED_ON-024,Based on,Positive,our starting point,(?<!\w)our\s+starting\s+point(?!\w),literal
+CCRO-BASED_ON-025,Based on,Positive,based largely on,(?<!\w)based\s+largely\s+on(?!\w),literal
+CCRO-NEGATE-001,Negate,Negative,refutes the claim,(?<!\w)refutes\s+the\s+claim(?!\w),literal
+CCRO-NEGATE-002,Negate,Negative,refuted the claim,(?<!\w)refuted\s+the\s+claim(?!\w),literal
+CCRO-NEGATE-003,Negate,Negative,disproves,(?<!\w)disproves(?!\w),literal
+CCRO-NEGATE-004,Negate,Negative,disproved,(?<!\w)disproved(?!\w),literal
+CCRO-NEGATE-005,Negate,Negative,falsifies,(?<!\w)falsifies(?!\w),literal
+CCRO-NEGATE-006,Negate,Negative,falsified,(?<!\w)falsified(?!\w),literal
+CCRO-NEGATE-007,Negate,Negative,invalidates,(?<!\w)invalidates(?!\w),literal
+CCRO-NEGATE-008,Negate,Negative,invalidated,(?<!\w)invalidated(?!\w),literal
+CCRO-NEGATE-009,Negate,Negative,is incorrect,(?<!\w)is\s+incorrect(?!\w),literal
+CCRO-NEGATE-010,Negate,Negative,is false,(?<!\w)is\s+false(?!\w),literal
+CCRO-NEGATE-011,Negate,Negative,does not hold,(?<!\w)does\s+not\s+hold(?!\w),literal
+CCRO-NEGATE-012,Negate,Negative,not supported by evidence,(?<!\w)not\s+supported\s+by\s+evidence(?!\w),literal
+CCRO-CRITICIZE-001,Criticize,Negative,a limitation of,(?<!\w)a\s+limitation\s+of(?!\w),literal
+CCRO-CRITICIZE-002,Criticize,Negative,limitations of,(?<!\w)limitations\s+of(?!\w),literal
+CCRO-CRITICIZE-003,Criticize,Negative,drawback of,(?<!\w)drawback\s+of(?!\w),literal
+CCRO-CRITICIZE-004,Criticize,Negative,drawbacks of,(?<!\w)drawbacks\s+of(?!\w),literal
+CCRO-CRITICIZE-005,Criticize,Negative,weakness of,(?<!\w)weakness\s+of(?!\w),literal
+CCRO-CRITICIZE-006,Criticize,Negative,weaknesses of,(?<!\w)weaknesses\s+of(?!\w),literal
+CCRO-CRITICIZE-007,Criticize,Negative,shortcoming of,(?<!\w)shortcoming\s+of(?!\w),literal
+CCRO-CRITICIZE-008,Criticize,Negative,shortcomings of,(?<!\w)shortcomings\s+of(?!\w),literal
+CCRO-CRITICIZE-009,Criticize,Negative,a flaw in,(?<!\w)a\s+flaw\s+in(?!\w),literal
+CCRO-CRITICIZE-010,Criticize,Negative,flaws in,(?<!\w)flaws\s+in(?!\w),literal
+CCRO-CRITICIZE-011,Criticize,Negative,fails to address,(?<!\w)fails\s+to\s+address(?!\w),literal
+CCRO-CRITICIZE-012,Criticize,Negative,does not address,(?<!\w)does\s+not\s+address(?!\w),literal
+CCRO-CRITICIZE-013,Criticize,Negative,cannot handle,(?<!\w)cannot\s+handle(?!\w),literal
+CCRO-CRITICIZE-014,Criticize,Negative,unable to handle,(?<!\w)unable\s+to\s+handle(?!\w),literal
+CCRO-CRITICIZE-015,Criticize,Negative,suffers from,(?<!\w)suffers\s+from(?!\w),literal
+CCRO-CRITICIZE-016,Criticize,Negative,lack of,(?<!\w)lack\s+of(?!\w),literal
+CCRO-CRITICIZE-017,Criticize,Negative,lacks,(?<!\w)lacks(?!\w),literal
+CCRO-CRITICIZE-018,Criticize,Negative,overlooks,(?<!\w)overlooks(?!\w),literal
+CCRO-CRITICIZE-019,Criticize,Negative,neglected,(?<!\w)neglected(?!\w),literal
+CCRO-CRITICIZE-020,Criticize,Negative,inadequate for,(?<!\w)inadequate\s+for(?!\w),literal
+CCRO-CRITICIZE-021,Criticize,Negative,insufficient for,(?<!\w)insufficient\s+for(?!\w),literal
+CCRO-CRITICIZE-022,Criticize,Negative,limited to,(?<!\w)limited\s+to(?!\w),literal
+CCRO-CRITICIZE-023,Criticize,Negative,poor performance of,(?<!\w)poor\s+performance\s+of(?!\w),literal
+CCRO-CRITICIZE-024,Criticize,Negative,problematic assumption,(?<!\w)problematic\s+assumption(?!\w),literal
+CCRO-CONTRAST-001,Contrast,Negative,differs from,(?<!\w)differs\s+from(?!\w),literal
+CCRO-CONTRAST-002,Contrast,Negative,different from,(?<!\w)different\s+from(?!\w),literal
+CCRO-CONTRAST-003,Contrast,Negative,in contrast to,(?<!\w)in\s+contrast\s+to(?!\w),literal
+CCRO-CONTRAST-004,Contrast,Negative,in contrast with,(?<!\w)in\s+contrast\s+with(?!\w),literal
+CCRO-CONTRAST-005,Contrast,Negative,by contrast,(?<!\w)by\s+contrast(?!\w),literal
+CCRO-CONTRAST-006,Contrast,Negative,unlike,(?<!\w)unlike(?!\w),literal
+CCRO-CONTRAST-007,Contrast,Negative,whereas,(?<!\w)whereas(?!\w),literal
+CCRO-CONTRAST-008,Contrast,Negative,while in contrast,(?<!\w)while\s+in\s+contrast(?!\w),literal
+CCRO-CONTRAST-009,Contrast,Negative,contrary to,(?<!\w)contrary\s+to(?!\w),literal
+CCRO-CONTRAST-010,Contrast,Negative,as opposed to,(?<!\w)as\s+opposed\s+to(?!\w),literal
+CCRO-CONTRAST-011,Contrast,Negative,rather than,(?<!\w)rather\s+than(?!\w),literal
+CCRO-CONTRAST-012,Contrast,Negative,instead of,(?<!\w)instead\s+of(?!\w),literal
+CCRO-CONTRAST-013,Contrast,Negative,diverges from,(?<!\w)diverges\s+from(?!\w),literal
+CCRO-CONTRAST-014,Contrast,Negative,departs from,(?<!\w)departs\s+from(?!\w),literal
+CCRO-CONTRAST-015,Contrast,Negative,distinct from,(?<!\w)distinct\s+from(?!\w),literal
+CCRO-CONTRAST-016,Contrast,Negative,differs significantly from,(?<!\w)differs\s+significantly\s+from(?!\w),literal
+CCRO-CONTRAST-017,Contrast,Negative,differs substantially from,(?<!\w)differs\s+substantially\s+from(?!\w),literal
+CCRO-CONTRAST-018,Contrast,Negative,differs in,(?<!\w)differs\s+in(?!\w),literal
+CCRO-CONTRAST-019,Contrast,Negative,contrasts with,(?<!\w)contrasts\s+with(?!\w),literal
+CCRO-CONTRAST-020,Contrast,Negative,contrast with,(?<!\w)contrast\s+with(?!\w),literal
+CCRO-CONTRAST-021,Compare,Neutral,compared against,(?<!\w)compared\s+against(?!\w),literal
+CCRO-CONTRAST-022,Compare,Neutral,compared to,(?<!\w)compared\s+to(?!\w),literal
+CCRO-CONTRAST-023,Compare,Neutral,as compared with,(?<!\w)as\s+compared\s+with(?!\w),literal
+CCRO-CONTRAST-024,Compare,Neutral,in comparison with,(?<!\w)in\s+comparison\s+with(?!\w),literal
+CCRO-CONTRAST-025,Contrast,Negative,better than,(?<!\w)better\s+than(?!\w),literal
+CCRO-CONTRAST-026,Contrast,Negative,worse than,(?<!\w)worse\s+than(?!\w),literal
+CCRO-CONTRAST-027,Contrast,Negative,outperforms,(?<!\w)outperforms(?!\w),literal
+CCRO-CONTRAST-028,Contrast,Negative,outperformed,(?<!\w)outperformed(?!\w),literal
+CCRO-CONTRAST-029,Contrast,Negative,underperforms,(?<!\w)underperforms(?!\w),literal
+CCRO-CONTRAST-030,Contrast,Negative,underperformed,(?<!\w)underperformed(?!\w),literal
+CCRO-CONTRAST-031,Compare,Neutral,versus,(?<!\w)versus(?!\w),literal
+CCRO-CONTRAST-032,Compare,Neutral,vs.,(?<!\w)vs\.(?!\w),literal
+CCRO-CONTRAST-033,Contrast,Negative,unlike prior work,(?<!\w)unlike\s+prior\s+work(?!\w),literal
+CCRO-CONTRAST-034,Contrast,Negative,unlike the method of,(?<!\w)unlike\s+the\s+method\s+of(?!\w),literal
+CCRO-CONTRAST-035,Contrast,Negative,contradicts,(?<!\w)contradicts(?!\w),literal
+CCRO-COMPARE-001,Compare,Neutral,similar to,(?<!\w)similar\s+to(?!\w),literal
+CCRO-COMPARE-002,Compare,Neutral,similarities with,(?<!\w)similarities\s+with(?!\w),literal
+CCRO-COMPARE-003,Compare,Neutral,similarities between,(?<!\w)similarities\s+between(?!\w),literal
+CCRO-COMPARE-004,Compare,Neutral,similarly to,(?<!\w)similarly\s+to(?!\w),literal
+CCRO-COMPARE-005,Compare,Neutral,like the work of,(?<!\w)like\s+the\s+work\s+of(?!\w),literal
+CCRO-COMPARE-006,Compare,Neutral,analogous to,(?<!\w)analogous\s+to(?!\w),literal
+CCRO-COMPARE-007,Compare,Neutral,comparable to,(?<!\w)comparable\s+to(?!\w),literal
+CCRO-COMPARE-008,Compare,Neutral,equivalent to,(?<!\w)equivalent\s+to(?!\w),literal
+CCRO-COMPARE-009,Compare,Neutral,consistent with,(?<!\w)consistent\s+with(?!\w),literal
+CCRO-COMPARE-010,Compare,Neutral,in agreement with,(?<!\w)in\s+agreement\s+with(?!\w),literal
+CCRO-COMPARE-011,Compare,Neutral,in line with,(?<!\w)in\s+line\s+with(?!\w),literal
+CCRO-COMPARE-012,Compare,Neutral,same as,(?<!\w)same\s+as(?!\w),literal
+CCRO-COMPARE-013,Compare,Neutral,resembles,(?<!\w)resembles(?!\w),literal
+CCRO-COMPARE-014,Compare,Neutral,same category as,(?<!\w)same\s+category\s+as(?!\w),literal
+CCRO-DISCUSS-001,Discuss,Neutral,previous work has shown,(?<!\w)previous\s+work\s+has\s+shown(?!\w),literal
+CCRO-DISCUSS-002,Discuss,Neutral,prior work has shown,(?<!\w)prior\s+work\s+has\s+shown(?!\w),literal
+CCRO-DISCUSS-003,Discuss,Neutral,earlier studies have shown,(?<!\w)earlier\s+studies\s+have\s+shown(?!\w),literal
+CCRO-DISCUSS-004,Discuss,Neutral,has been studied by,(?<!\w)has\s+been\s+studied\s+by(?!\w),literal
+CCRO-DISCUSS-005,Discuss,Neutral,was studied by,(?<!\w)was\s+studied\s+by(?!\w),literal
+CCRO-DISCUSS-006,Discuss,Neutral,has been investigated by,(?<!\w)has\s+been\s+investigated\s+by(?!\w),literal
+CCRO-DISCUSS-007,Discuss,Neutral,has been examined by,(?<!\w)has\s+been\s+examined\s+by(?!\w),literal
+CCRO-DISCUSS-008,Discuss,Neutral,examined in prior work,(?<!\w)examined\s+in\s+prior\s+work(?!\w),literal
+CCRO-DISCUSS-009,Discuss,Neutral,previously investigated,(?<!\w)previously\s+investigated(?!\w),literal
+CCRO-DISCUSS-010,Discuss,Neutral,was introduced by,(?<!\w)was\s+introduced\s+by(?!\w),literal
+CCRO-DISCUSS-011,Discuss,Neutral,was proposed by,(?<!\w)was\s+proposed\s+by(?!\w),literal
+CCRO-DISCUSS-012,Discuss,Neutral,have proposed,(?<!\w)have\s+proposed(?!\w),literal
+CCRO-DISCUSS-013,Discuss,Neutral,has proposed,(?<!\w)has\s+proposed(?!\w),literal
+CCRO-DISCUSS-014,Discuss,Neutral,proposed by,(?<!\w)proposed\s+by(?!\w),literal
+CCRO-DISCUSS-015,Discuss,Neutral,as described in,(?<!\w)as\s+described\s+in(?!\w),literal
+CCRO-DISCUSS-016,Discuss,Neutral,is described in,(?<!\w)is\s+described\s+in(?!\w),literal
+CCRO-DISCUSS-017,Discuss,Neutral,are described in,(?<!\w)are\s+described\s+in(?!\w),literal
+CCRO-DISCUSS-018,Discuss,Neutral,described by,(?<!\w)described\s+by(?!\w),literal
+CCRO-DISCUSS-019,Discuss,Neutral,discussed by,(?<!\w)discussed\s+by(?!\w),literal
+CCRO-DISCUSS-020,Discuss,Neutral,discussed in,(?<!\w)discussed\s+in(?!\w),literal
+CCRO-DISCUSS-021,Discuss,Neutral,for a detailed discussion,(?<!\w)for\s+a\s+detailed\s+discussion(?!\w),literal
+CCRO-DISCUSS-022,Discuss,Neutral,for details see,(?<!\w)for\s+details\s+see(?!\w),literal
+CCRO-DISCUSS-023,Discuss,Neutral,see also,(?<!\w)see\s+also(?!\w),literal
+CCRO-DISCUSS-024,Discuss,Neutral,see for example,(?<!\w)see\s+for\s+example(?!\w),literal
+CCRO-DISCUSS-025,Discuss,Neutral,for an overview,(?<!\w)for\s+an\s+overview(?!\w),literal
+CCRO-DISCUSS-026,Discuss,Neutral,for a review,(?<!\w)for\s+a\s+review(?!\w),literal
+CCRO-DISCUSS-027,Discuss,Neutral,surveyed by,(?<!\w)surveyed\s+by(?!\w),literal
+CCRO-DISCUSS-028,Discuss,Neutral,reviewed by,(?<!\w)reviewed\s+by(?!\w),literal
+CCRO-DISCUSS-029,Discuss,Neutral,according to,(?<!\w)according\s+to(?!\w),literal
+CCRO-DISCUSS-030,Discuss,Neutral,as noted by,(?<!\w)as\s+noted\s+by(?!\w),literal
+CCRO-DISCUSS-031,Discuss,Neutral,as reported by,(?<!\w)as\s+reported\s+by(?!\w),literal
+CCRO-NEW-INCORPORATE-001,Incorporate,Positive,we adopt the,(?<!\w)we\s+adopt\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-002,Incorporate,Positive,we adopted the,(?<!\w)we\s+adopted\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-003,Incorporate,Positive,we employ the,(?<!\w)we\s+employ\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-004,Incorporate,Positive,we employed the,(?<!\w)we\s+employed\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-005,Incorporate,Positive,we implement the,(?<!\w)we\s+implement\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-006,Incorporate,Positive,we implemented the,(?<!\w)we\s+implemented\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-007,Incorporate,Positive,we integrate the,(?<!\w)we\s+integrate\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-008,Incorporate,Positive,we integrated the,(?<!\w)we\s+integrated\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-009,Incorporate,Positive,we incorporate the,(?<!\w)we\s+incorporate\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-010,Incorporate,Positive,we incorporated the,(?<!\w)we\s+incorporated\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-011,Incorporate,Positive,we utilize the,(?<!\w)we\s+utilize\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-012,Incorporate,Positive,we utilized the,(?<!\w)we\s+utilized\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-013,Incorporate,Positive,we use the algorithm of,(?<!\w)we\s+use\s+the\s+algorithm\s+of(?!\w),literal
+CCRO-NEW-INCORPORATE-014,Incorporate,Positive,we used the algorithm of,(?<!\w)we\s+used\s+the\s+algorithm\s+of(?!\w),literal
+CCRO-NEW-INCORPORATE-015,Incorporate,Positive,our implementation uses,(?<!\w)our\s+implementation\s+uses(?!\w),literal
+CCRO-NEW-INCORPORATE-016,Incorporate,Positive,our approach employs,(?<!\w)our\s+approach\s+employs(?!\w),literal
+CCRO-NEW-INCORPORATE-017,Incorporate,Positive,our system employs,(?<!\w)our\s+system\s+employs(?!\w),literal
+CCRO-NEW-INCORPORATE-018,Incorporate,Positive,our model incorporates,(?<!\w)our\s+model\s+incorporates(?!\w),literal
+CCRO-NEW-INCORPORATE-019,Incorporate,Positive,the model incorporates,(?<!\w)the\s+model\s+incorporates(?!\w),literal
+CCRO-NEW-INCORPORATE-020,Incorporate,Positive,the method incorporates,(?<!\w)the\s+method\s+incorporates(?!\w),literal
+CCRO-NEW-INCORPORATE-021,Incorporate,Positive,incorporation of the,(?<!\w)incorporation\s+of\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-022,Incorporate,Positive,integrated into our,(?<!\w)integrated\s+into\s+our(?!\w),literal
+CCRO-NEW-INCORPORATE-023,Incorporate,Positive,incorporated into our,(?<!\w)incorporated\s+into\s+our(?!\w),literal
+CCRO-NEW-INCORPORATE-024,Incorporate,Positive,adopted from,(?<!\w)adopted\s+from(?!\w),literal
+CCRO-NEW-INCORPORATE-025,Incorporate,Positive,borrowed from,(?<!\w)borrowed\s+from(?!\w),literal
+CCRO-NEW-INCORPORATE-026,Incorporate,Positive,we borrowed the,(?<!\w)we\s+borrowed\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-027,Incorporate,Positive,we reuse the,(?<!\w)we\s+reuse\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-028,Incorporate,Positive,we reused the,(?<!\w)we\s+reused\s+the(?!\w),literal
+CCRO-NEW-INCORPORATE-029,Incorporate,Positive,re-used the method,(?<!\w)re\-used\s+the\s+method(?!\w),literal
+CCRO-NEW-INCORPORATE-030,Incorporate,Positive,reused the model,(?<!\w)reused\s+the\s+model(?!\w),literal
+CCRO-NEW-INCORPORATE-031,Incorporate,Positive,adopt the procedure,(?<!\w)adopt\s+the\s+procedure(?!\w),literal
+CCRO-NEW-INCORPORATE-032,Incorporate,Positive,adopted the procedure,(?<!\w)adopted\s+the\s+procedure(?!\w),literal
+CCRO-NEW-INCORPORATE-033,Incorporate,Positive,employed as a component,(?<!\w)employed\s+as\s+a\s+component(?!\w),literal
+CCRO-NEW-INCORPORATE-034,Incorporate,Positive,integrated as a component,(?<!\w)integrated\s+as\s+a\s+component(?!\w),literal
+CCRO-NEW-INCORPORATE-035,Incorporate,Positive,used the technique introduced,(?<!\w)used\s+the\s+technique\s+introduced(?!\w),literal
+CCRO-NEW-INCORPORATE-036,Incorporate,Positive,used the approach developed,(?<!\w)used\s+the\s+approach\s+developed(?!\w),literal
+CCRO-NEW-INCORPORATE-037,Incorporate,Positive,uses the algorithm proposed,(?<!\w)uses\s+the\s+algorithm\s+proposed(?!\w),literal
+CCRO-NEW-INCORPORATE-038,Incorporate,Positive,employing the method proposed,(?<!\w)employing\s+the\s+method\s+proposed(?!\w),literal
+CCRO-NEW-INCORPORATE-039,Incorporate,Positive,incorporating features from,(?<!\w)incorporating\s+features\s+from(?!\w),literal
+CCRO-NEW-INCORPORATE-040,Incorporate,Positive,utilized as part of our,(?<!\w)utilized\s+as\s+part\s+of\s+our(?!\w),literal
+CCRO-NEW-INCORPORATE-041,Incorporate,Positive,part of our implementation,(?<!\w)part\s+of\s+our\s+implementation(?!\w),literal
+CCRO-NEW-INCORPORATE-042,Incorporate,Positive,included in our system,(?<!\w)included\s+in\s+our\s+system(?!\w),literal
+CCRO-NEW-INCORPORATE-043,Incorporate,Positive,incorporated into the system,(?<!\w)incorporated\s+into\s+the\s+system(?!\w),literal
+CCRO-NEW-INCORPORATE-044,Incorporate,Positive,implemented using the algorithm,(?<!\w)implemented\s+using\s+the\s+algorithm(?!\w),literal
+CCRO-NEW-INCORPORATE-045,Incorporate,Positive,replicated the procedure from,(?<!\w)replicated\s+the\s+procedure\s+from(?!\w),literal
+CCRO-NEW-INCORPORATE-046,Incorporate,Positive,apply the technique proposed,(?<!\w)apply\s+the\s+technique\s+proposed(?!\w),literal
+CCRO-NEW-EXTEND-001,Extend,Positive,extend previous work,(?<!\w)extend\s+previous\s+work(?!\w),literal
+CCRO-NEW-EXTEND-002,Extend,Positive,extends previous work,(?<!\w)extends\s+previous\s+work(?!\w),literal
+CCRO-NEW-EXTEND-003,Extend,Positive,extending previous work,(?<!\w)extending\s+previous\s+work(?!\w),literal
+CCRO-NEW-EXTEND-004,Extend,Positive,extended previous work,(?<!\w)extended\s+previous\s+work(?!\w),literal
+CCRO-NEW-EXTEND-005,Extend,Positive,extend prior work,(?<!\w)extend\s+prior\s+work(?!\w),literal
+CCRO-NEW-EXTEND-006,Extend,Positive,extends prior work,(?<!\w)extends\s+prior\s+work(?!\w),literal
+CCRO-NEW-EXTEND-007,Extend,Positive,extending prior work,(?<!\w)extending\s+prior\s+work(?!\w),literal
+CCRO-NEW-EXTEND-008,Extend,Positive,extended prior work,(?<!\w)extended\s+prior\s+work(?!\w),literal
+CCRO-NEW-EXTEND-009,Extend,Positive,an extension to,(?<!\w)an\s+extension\s+to(?!\w),literal
+CCRO-NEW-EXTEND-010,Extend,Positive,further develop the,(?<!\w)further\s+develop\s+the(?!\w),literal
+CCRO-NEW-EXTEND-011,Extend,Positive,further developed the,(?<!\w)further\s+developed\s+the(?!\w),literal
+CCRO-NEW-EXTEND-012,Extend,Positive,further extends the,(?<!\w)further\s+extends\s+the(?!\w),literal
+CCRO-NEW-EXTEND-013,Extend,Positive,further extend the,(?<!\w)further\s+extend\s+the(?!\w),literal
+CCRO-NEW-EXTEND-014,Extend,Positive,building on previous work,(?<!\w)building\s+on\s+previous\s+work(?!\w),literal
+CCRO-NEW-EXTEND-015,Extend,Positive,building on prior work,(?<!\w)building\s+on\s+prior\s+work(?!\w),literal
+CCRO-NEW-EXTEND-016,Extend,Positive,building upon prior work,(?<!\w)building\s+upon\s+prior\s+work(?!\w),literal
+CCRO-NEW-EXTEND-017,Extend,Positive,generalization of the method,(?<!\w)generalization\s+of\s+the\s+method(?!\w),literal
+CCRO-NEW-EXTEND-018,Extend,Positive,generalization of previous work,(?<!\w)generalization\s+of\s+previous\s+work(?!\w),literal
+CCRO-NEW-EXTEND-019,Extend,Positive,generalize the framework,(?<!\w)generalize\s+the\s+framework(?!\w),literal
+CCRO-NEW-EXTEND-020,Extend,Positive,generalized the framework,(?<!\w)generalized\s+the\s+framework(?!\w),literal
+CCRO-NEW-EXTEND-021,Extend,Positive,we extend the,(?<!\w)we\s+extend\s+the(?!\w),literal
+CCRO-NEW-EXTEND-022,Extend,Positive,we extended the,(?<!\w)we\s+extended\s+the(?!\w),literal
+CCRO-NEW-EXTEND-023,Extend,Positive,we extend this approach,(?<!\w)we\s+extend\s+this\s+approach(?!\w),literal
+CCRO-NEW-EXTEND-024,Extend,Positive,we extend their approach,(?<!\w)we\s+extend\s+their\s+approach(?!\w),literal
+CCRO-NEW-EXTEND-025,Extend,Positive,we extend this method,(?<!\w)we\s+extend\s+this\s+method(?!\w),literal
+CCRO-NEW-EXTEND-026,Extend,Positive,we improve on the,(?<!\w)we\s+improve\s+on\s+the(?!\w),literal
+CCRO-NEW-EXTEND-027,Extend,Positive,we improved on the,(?<!\w)we\s+improved\s+on\s+the(?!\w),literal
+CCRO-NEW-EXTEND-028,Extend,Positive,we improve upon the,(?<!\w)we\s+improve\s+upon\s+the(?!\w),literal
+CCRO-NEW-EXTEND-029,Extend,Positive,we improve their model,(?<!\w)we\s+improve\s+their\s+model(?!\w),literal
+CCRO-NEW-EXTEND-030,Extend,Positive,we refine the,(?<!\w)we\s+refine\s+the(?!\w),literal
+CCRO-NEW-EXTEND-031,Extend,Positive,we refined the,(?<!\w)we\s+refined\s+the(?!\w),literal
+CCRO-NEW-EXTEND-032,Extend,Positive,we enhance the,(?<!\w)we\s+enhance\s+the(?!\w),literal
+CCRO-NEW-EXTEND-033,Extend,Positive,we enhanced the,(?<!\w)we\s+enhanced\s+the(?!\w),literal
+CCRO-NEW-EXTEND-034,Extend,Positive,we modify the approach,(?<!\w)we\s+modify\s+the\s+approach(?!\w),literal
+CCRO-NEW-EXTEND-035,Extend,Positive,we modified the approach,(?<!\w)we\s+modified\s+the\s+approach(?!\w),literal
+CCRO-NEW-EXTEND-036,Extend,Positive,we modify the algorithm,(?<!\w)we\s+modify\s+the\s+algorithm(?!\w),literal
+CCRO-NEW-EXTEND-037,Extend,Positive,we modified their method,(?<!\w)we\s+modified\s+their\s+method(?!\w),literal
+CCRO-NEW-EXTEND-038,Extend,Positive,our extension of,(?<!\w)our\s+extension\s+of(?!\w),literal
+CCRO-NEW-EXTEND-039,Extend,Positive,our extensions to,(?<!\w)our\s+extensions\s+to(?!\w),literal
+CCRO-NEW-EXTEND-040,Extend,Positive,extending the model of,(?<!\w)extending\s+the\s+model\s+of(?!\w),literal
+CCRO-NEW-EXTEND-041,Extend,Positive,extension of the algorithm,(?<!\w)extension\s+of\s+the\s+algorithm(?!\w),literal
+CCRO-NEW-EXTEND-042,Extend,Positive,adapt and extend,(?<!\w)adapt\s+and\s+extend(?!\w),literal
+CCRO-NEW-EXTEND-043,Extend,Positive,extended version of,(?<!\w)extended\s+version\s+of(?!\w),literal
+CCRO-NEW-EXTEND-044,Extend,Positive,improved version of the,(?<!\w)improved\s+version\s+of\s+the(?!\w),literal
+CCRO-NEW-EXTEND-045,Extend,Positive,new variant of their,(?<!\w)new\s+variant\s+of\s+their(?!\w),literal
+CCRO-NEW-EXTEND-046,Extend,Positive,further refinement of,(?<!\w)further\s+refinement\s+of(?!\w),literal
+CCRO-NEW-EXTEND-047,Extend,Positive,adapted and extended,(?<!\w)adapted\s+and\s+extended(?!\w),literal
+CCRO-NEW-EXTEND-048,Extend,Positive,enrich the approach of,(?<!\w)enrich\s+the\s+approach\s+of(?!\w),literal
+CCRO-NEW-EXTEND-049,Extend,Positive,we generalize the,(?<!\w)we\s+generalize\s+the(?!\w),literal
+CCRO-NEW-EXTEND-050,Extend,Positive,we generalised the,(?<!\w)we\s+generalised\s+the(?!\w),literal
+CCRO-NEW-BASED_ON-001,Based on,Positive,following prior work,(?<!\w)following\s+prior\s+work(?!\w),literal
+CCRO-NEW-BASED_ON-002,Based on,Positive,following earlier work,(?<!\w)following\s+earlier\s+work(?!\w),literal
+CCRO-NEW-BASED_ON-003,Based on,Positive,following the work of,(?<!\w)following\s+the\s+work\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-004,Based on,Positive,based on previous work,(?<!\w)based\s+on\s+previous\s+work(?!\w),literal
+CCRO-NEW-BASED_ON-005,Based on,Positive,based on prior work,(?<!\w)based\s+on\s+prior\s+work(?!\w),literal
+CCRO-NEW-BASED_ON-006,Based on,Positive,based on the work of,(?<!\w)based\s+on\s+the\s+work\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-007,Based on,Positive,based on the method of,(?<!\w)based\s+on\s+the\s+method\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-008,Based on,Positive,based on the approach of,(?<!\w)based\s+on\s+the\s+approach\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-009,Based on,Positive,based on the model of,(?<!\w)based\s+on\s+the\s+model\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-010,Based on,Positive,based on the algorithm of,(?<!\w)based\s+on\s+the\s+algorithm\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-011,Based on,Positive,based on the framework of,(?<!\w)based\s+on\s+the\s+framework\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-012,Based on,Positive,our approach is based on,(?<!\w)our\s+approach\s+is\s+based\s+on(?!\w),literal
+CCRO-NEW-BASED_ON-013,Based on,Positive,our model is based on,(?<!\w)our\s+model\s+is\s+based\s+on(?!\w),literal
+CCRO-NEW-BASED_ON-014,Based on,Positive,our system is based on,(?<!\w)our\s+system\s+is\s+based\s+on(?!\w),literal
+CCRO-NEW-BASED_ON-015,Based on,Positive,our work is based on,(?<!\w)our\s+work\s+is\s+based\s+on(?!\w),literal
+CCRO-NEW-BASED_ON-016,Based on,Positive,the present study is based on,(?<!\w)the\s+present\s+study\s+is\s+based\s+on(?!\w),literal
+CCRO-NEW-BASED_ON-017,Based on,Positive,we take as a starting point,(?<!\w)we\s+take\s+as\s+a\s+starting\s+point(?!\w),literal
+CCRO-NEW-BASED_ON-018,Based on,Positive,we take the approach of,(?<!\w)we\s+take\s+the\s+approach\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-019,Based on,Positive,we take the model of,(?<!\w)we\s+take\s+the\s+model\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-020,Based on,Positive,we use as a foundation,(?<!\w)we\s+use\s+as\s+a\s+foundation(?!\w),literal
+CCRO-NEW-BASED_ON-021,Based on,Positive,serves as the foundation,(?<!\w)serves\s+as\s+the\s+foundation(?!\w),literal
+CCRO-NEW-BASED_ON-022,Based on,Positive,serves as a foundation,(?<!\w)serves\s+as\s+a\s+foundation(?!\w),literal
+CCRO-NEW-BASED_ON-023,Based on,Positive,is the foundation of,(?<!\w)is\s+the\s+foundation\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-024,Based on,Positive,as a point of departure,(?<!\w)as\s+a\s+point\s+of\s+departure(?!\w),literal
+CCRO-NEW-BASED_ON-025,Based on,Positive,as a starting point,(?<!\w)as\s+a\s+starting\s+point(?!\w),literal
+CCRO-NEW-BASED_ON-026,Based on,Positive,the groundwork laid by,(?<!\w)the\s+groundwork\s+laid\s+by(?!\w),literal
+CCRO-NEW-BASED_ON-027,Based on,Positive,foundational work of,(?<!\w)foundational\s+work\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-028,Based on,Positive,the foundations of this work,(?<!\w)the\s+foundations\s+of\s+this\s+work(?!\w),literal
+CCRO-NEW-BASED_ON-029,Based on,Positive,our framework follows,(?<!\w)our\s+framework\s+follows(?!\w),literal
+CCRO-NEW-BASED_ON-030,Based on,Positive,our approach follows,(?<!\w)our\s+approach\s+follows(?!\w),literal
+CCRO-NEW-BASED_ON-031,Based on,Positive,we follow the framework,(?<!\w)we\s+follow\s+the\s+framework(?!\w),literal
+CCRO-NEW-BASED_ON-032,Based on,Positive,we follow their method,(?<!\w)we\s+follow\s+their\s+method(?!\w),literal
+CCRO-NEW-BASED_ON-033,Based on,Positive,we start from the,(?<!\w)we\s+start\s+from\s+the(?!\w),literal
+CCRO-NEW-BASED_ON-034,Based on,Positive,we started from the,(?<!\w)we\s+started\s+from\s+the(?!\w),literal
+CCRO-NEW-BASED_ON-035,Based on,Positive,build our approach around,(?<!\w)build\s+our\s+approach\s+around(?!\w),literal
+CCRO-NEW-BASED_ON-036,Based on,Positive,our method builds on the theory,(?<!\w)our\s+method\s+builds\s+on\s+the\s+theory(?!\w),literal
+CCRO-NEW-BASED_ON-037,Based on,Positive,predicated on the formulation,(?<!\w)predicated\s+on\s+the\s+formulation(?!\w),literal
+CCRO-NEW-BASED_ON-038,Based on,Positive,inspired by the work of,(?<!\w)inspired\s+by\s+the\s+work\s+of(?!\w),literal
+CCRO-NEW-BASED_ON-039,Based on,Positive,the foundation for our model,(?<!\w)the\s+foundation\s+for\s+our\s+model(?!\w),literal
+CCRO-NEW-BASED_ON-040,Based on,Positive,derives from the approach,(?<!\w)derives\s+from\s+the\s+approach(?!\w),literal
+CCRO-NEW-BASED_ON-041,Based on,Positive,derived from previous work,(?<!\w)derived\s+from\s+previous\s+work(?!\w),literal
+CCRO-NEW-BASED_ON-042,Based on,Positive,conceptual basis for our,(?<!\w)conceptual\s+basis\s+for\s+our(?!\w),literal
+CCRO-NEW-BASED_ON-043,Based on,Positive,underlying framework is taken,(?<!\w)underlying\s+framework\s+is\s+taken(?!\w),literal
+CCRO-NEW-BASED_ON-044,Based on,Positive,underlying architecture follows,(?<!\w)underlying\s+architecture\s+follows(?!\w),literal
+CCRO-NEW-NEGATE-001,Negate,Negative,contrary to the claim,(?<!\w)contrary\s+to\s+the\s+claim(?!\w),literal
+CCRO-NEW-NEGATE-002,Negate,Negative,contradicts the claim,(?<!\w)contradicts\s+the\s+claim(?!\w),literal
+CCRO-NEW-NEGATE-003,Negate,Negative,contradicting the conclusion,(?<!\w)contradicting\s+the\s+conclusion(?!\w),literal
+CCRO-NEW-NEGATE-004,Negate,Negative,we refute the,(?<!\w)we\s+refute\s+the(?!\w),literal
+CCRO-NEW-NEGATE-005,Negate,Negative,we refuted the,(?<!\w)we\s+refuted\s+the(?!\w),literal
+CCRO-NEW-NEGATE-006,Negate,Negative,we disprove the,(?<!\w)we\s+disprove\s+the(?!\w),literal
+CCRO-NEW-NEGATE-007,Negate,Negative,we disproved the,(?<!\w)we\s+disproved\s+the(?!\w),literal
+CCRO-NEW-NEGATE-008,Negate,Negative,we falsify the,(?<!\w)we\s+falsify\s+the(?!\w),literal
+CCRO-NEW-NEGATE-009,Negate,Negative,we falsified the,(?<!\w)we\s+falsified\s+the(?!\w),literal
+CCRO-NEW-NEGATE-010,Negate,Negative,we reject the claim,(?<!\w)we\s+reject\s+the\s+claim(?!\w),literal
+CCRO-NEW-NEGATE-011,Negate,Negative,the claim is false,(?<!\w)the\s+claim\s+is\s+false(?!\w),literal
+CCRO-NEW-NEGATE-012,Negate,Negative,the claim is incorrect,(?<!\w)the\s+claim\s+is\s+incorrect(?!\w),literal
+CCRO-NEW-NEGATE-013,Negate,Negative,the conclusion is invalid,(?<!\w)the\s+conclusion\s+is\s+invalid(?!\w),literal
+CCRO-NEW-NEGATE-014,Negate,Negative,the hypothesis is invalid,(?<!\w)the\s+hypothesis\s+is\s+invalid(?!\w),literal
+CCRO-NEW-NEGATE-015,Negate,Negative,the assumption is false,(?<!\w)the\s+assumption\s+is\s+false(?!\w),literal
+CCRO-NEW-NEGATE-016,Negate,Negative,the argument is unsound,(?<!\w)the\s+argument\s+is\s+unsound(?!\w),literal
+CCRO-NEW-NEGATE-017,Negate,Negative,the claim does not hold,(?<!\w)the\s+claim\s+does\s+not\s+hold(?!\w),literal
+CCRO-NEW-NEGATE-018,Negate,Negative,the prediction does not hold,(?<!\w)the\s+prediction\s+does\s+not\s+hold(?!\w),literal
+CCRO-NEW-NEGATE-019,Negate,Negative,the conclusion does not hold,(?<!\w)the\s+conclusion\s+does\s+not\s+hold(?!\w),literal
+CCRO-NEW-NEGATE-020,Negate,Negative,we find no support for,(?<!\w)we\s+find\s+no\s+support\s+for(?!\w),literal
+CCRO-NEW-NEGATE-021,Negate,Negative,there is no evidence for the claim,(?<!\w)there\s+is\s+no\s+evidence\s+for\s+the\s+claim(?!\w),literal
+CCRO-NEW-NEGATE-022,Negate,Negative,the reported conclusion is wrong,(?<!\w)the\s+reported\s+conclusion\s+is\s+wrong(?!\w),literal
+CCRO-NEW-NEGATE-023,Negate,Negative,empirical evidence contradicts,(?<!\w)empirical\s+evidence\s+contradicts(?!\w),literal
+CCRO-NEW-NEGATE-024,Negate,Negative,the results contradict the claim,(?<!\w)the\s+results\s+contradict\s+the\s+claim(?!\w),literal
+CCRO-NEW-NEGATE-025,Negate,Negative,the evidence refutes,(?<!\w)the\s+evidence\s+refutes(?!\w),literal
+CCRO-NEW-NEGATE-026,Negate,Negative,previous claims are invalid,(?<!\w)previous\s+claims\s+are\s+invalid(?!\w),literal
+CCRO-NEW-NEGATE-027,Negate,Negative,invalidates the assumption,(?<!\w)invalidates\s+the\s+assumption(?!\w),literal
+CCRO-NEW-NEGATE-028,Negate,Negative,disproves their hypothesis,(?<!\w)disproves\s+their\s+hypothesis(?!\w),literal
+CCRO-NEW-NEGATE-029,Negate,Negative,rejects the assertion,(?<!\w)rejects\s+the\s+assertion(?!\w),literal
+CCRO-NEW-NEGATE-030,Negate,Negative,their assumption is untenable,(?<!\w)their\s+assumption\s+is\s+untenable(?!\w),literal
+CCRO-NEW-NEGATE-031,Negate,Negative,the proposed claim is unsupported,(?<!\w)the\s+proposed\s+claim\s+is\s+unsupported(?!\w),literal
+CCRO-NEW-NEGATE-032,Negate,Negative,the theory is falsified,(?<!\w)the\s+theory\s+is\s+falsified(?!\w),literal
+CCRO-NEW-NEGATE-033,Negate,Negative,we show this is false,(?<!\w)we\s+show\s+this\s+is\s+false(?!\w),literal
+CCRO-NEW-NEGATE-034,Negate,Negative,we show that this is incorrect,(?<!\w)we\s+show\s+that\s+this\s+is\s+incorrect(?!\w),literal
+CCRO-NEW-NEGATE-035,Negate,Negative,cannot be correct,(?<!\w)cannot\s+be\s+correct(?!\w),literal
+CCRO-NEW-NEGATE-036,Negate,Negative,does not withstand scrutiny,(?<!\w)does\s+not\s+withstand\s+scrutiny(?!\w),literal
+CCRO-NEW-CRITICIZE-001,Criticize,Negative,one limitation is,(?<!\w)one\s+limitation\s+is(?!\w),literal
+CCRO-NEW-CRITICIZE-002,Criticize,Negative,an important limitation,(?<!\w)an\s+important\s+limitation(?!\w),literal
+CCRO-NEW-CRITICIZE-003,Criticize,Negative,important limitations of,(?<!\w)important\s+limitations\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-004,Criticize,Negative,major limitation of,(?<!\w)major\s+limitation\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-005,Criticize,Negative,major drawbacks of,(?<!\w)major\s+drawbacks\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-006,Criticize,Negative,the main drawback of,(?<!\w)the\s+main\s+drawback\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-007,Criticize,Negative,the main weakness of,(?<!\w)the\s+main\s+weakness\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-008,Criticize,Negative,its main limitation,(?<!\w)its\s+main\s+limitation(?!\w),literal
+CCRO-NEW-CRITICIZE-009,Criticize,Negative,its key limitation,(?<!\w)its\s+key\s+limitation(?!\w),literal
+CCRO-NEW-CRITICIZE-010,Criticize,Negative,the main problem with,(?<!\w)the\s+main\s+problem\s+with(?!\w),literal
+CCRO-NEW-CRITICIZE-011,Criticize,Negative,problem with previous work,(?<!\w)problem\s+with\s+previous\s+work(?!\w),literal
+CCRO-NEW-CRITICIZE-012,Criticize,Negative,problematic aspects of,(?<!\w)problematic\s+aspects\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-013,Criticize,Negative,shortcomings in previous work,(?<!\w)shortcomings\s+in\s+previous\s+work(?!\w),literal
+CCRO-NEW-CRITICIZE-014,Criticize,Negative,limitations in prior work,(?<!\w)limitations\s+in\s+prior\s+work(?!\w),literal
+CCRO-NEW-CRITICIZE-015,Criticize,Negative,prior approaches suffer from,(?<!\w)prior\s+approaches\s+suffer\s+from(?!\w),literal
+CCRO-NEW-CRITICIZE-016,Criticize,Negative,previous approaches suffer from,(?<!\w)previous\s+approaches\s+suffer\s+from(?!\w),literal
+CCRO-NEW-CRITICIZE-017,Criticize,Negative,previous methods fail to,(?<!\w)previous\s+methods\s+fail\s+to(?!\w),literal
+CCRO-NEW-CRITICIZE-018,Criticize,Negative,existing approaches fail to,(?<!\w)existing\s+approaches\s+fail\s+to(?!\w),literal
+CCRO-NEW-CRITICIZE-019,Criticize,Negative,existing methods do not address,(?<!\w)existing\s+methods\s+do\s+not\s+address(?!\w),literal
+CCRO-NEW-CRITICIZE-020,Criticize,Negative,previous methods cannot,(?<!\w)previous\s+methods\s+cannot(?!\w),literal
+CCRO-NEW-CRITICIZE-021,Criticize,Negative,fails to capture,(?<!\w)fails\s+to\s+capture(?!\w),literal
+CCRO-NEW-CRITICIZE-022,Criticize,Negative,fails to account for,(?<!\w)fails\s+to\s+account\s+for(?!\w),literal
+CCRO-NEW-CRITICIZE-023,Criticize,Negative,does not account for,(?<!\w)does\s+not\s+account\s+for(?!\w),literal
+CCRO-NEW-CRITICIZE-024,Criticize,Negative,cannot account for,(?<!\w)cannot\s+account\s+for(?!\w),literal
+CCRO-NEW-CRITICIZE-025,Criticize,Negative,does not consider,(?<!\w)does\s+not\s+consider(?!\w),literal
+CCRO-NEW-CRITICIZE-026,Criticize,Negative,failed to consider,(?<!\w)failed\s+to\s+consider(?!\w),literal
+CCRO-NEW-CRITICIZE-027,Criticize,Negative,overlooks the,(?<!\w)overlooks\s+the(?!\w),literal
+CCRO-NEW-CRITICIZE-028,Criticize,Negative,ignored the,(?<!\w)ignored\s+the(?!\w),literal
+CCRO-NEW-CRITICIZE-029,Criticize,Negative,fails under,(?<!\w)fails\s+under(?!\w),literal
+CCRO-NEW-CRITICIZE-030,Criticize,Negative,is prone to errors,(?<!\w)is\s+prone\s+to\s+errors(?!\w),literal
+CCRO-NEW-CRITICIZE-031,Criticize,Negative,computationally expensive compared with,(?<!\w)computationally\s+expensive\s+compared\s+with(?!\w),literal
+CCRO-NEW-CRITICIZE-032,Criticize,Negative,computationally inefficient,(?<!\w)computationally\s+inefficient(?!\w),literal
+CCRO-NEW-CRITICIZE-033,Criticize,Negative,does not generalize,(?<!\w)does\s+not\s+generalize(?!\w),literal
+CCRO-NEW-CRITICIZE-034,Criticize,Negative,fails to generalize,(?<!\w)fails\s+to\s+generalize(?!\w),literal
+CCRO-NEW-CRITICIZE-035,Criticize,Negative,limited applicability of,(?<!\w)limited\s+applicability\s+of(?!\w),literal
+CCRO-NEW-CRITICIZE-036,Criticize,Negative,the approach is limited by,(?<!\w)the\s+approach\s+is\s+limited\s+by(?!\w),literal
+CCRO-NEW-CRITICIZE-037,Criticize,Negative,the method is restricted to,(?<!\w)the\s+method\s+is\s+restricted\s+to(?!\w),literal
+CCRO-NEW-CRITICIZE-038,Criticize,Negative,inadequate for the,(?<!\w)inadequate\s+for\s+the(?!\w),literal
+CCRO-NEW-CRITICIZE-039,Criticize,Negative,insufficient to capture,(?<!\w)insufficient\s+to\s+capture(?!\w),literal
+CCRO-NEW-CRITICIZE-040,Criticize,Negative,unreliable under,(?<!\w)unreliable\s+under(?!\w),literal
+CCRO-NEW-CRITICIZE-041,Criticize,Negative,inaccurate for,(?<!\w)inaccurate\s+for(?!\w),literal
+CCRO-NEW-CRITICIZE-042,Criticize,Negative,has low accuracy,(?<!\w)has\s+low\s+accuracy(?!\w),literal
+CCRO-NEW-CRITICIZE-043,Criticize,Negative,low performance on,(?<!\w)low\s+performance\s+on(?!\w),literal
+CCRO-NEW-CRITICIZE-044,Criticize,Negative,cannot cope with,(?<!\w)cannot\s+cope\s+with(?!\w),literal
+CCRO-NEW-CRITICIZE-045,Criticize,Negative,does not scale to,(?<!\w)does\s+not\s+scale\s+to(?!\w),literal
+CCRO-NEW-CRITICIZE-046,Criticize,Negative,requires unrealistic assumptions,(?<!\w)requires\s+unrealistic\s+assumptions(?!\w),literal
+CCRO-NEW-CRITICIZE-047,Criticize,Negative,violates this assumption,(?<!\w)violates\s+this\s+assumption(?!\w),literal
+CCRO-NEW-CRITICIZE-048,Criticize,Negative,the limitation of this approach,(?<!\w)the\s+limitation\s+of\s+this\s+approach(?!\w),literal
+CCRO-NEW-CRITICIZE-049,Criticize,Negative,we identify flaws in,(?<!\w)we\s+identify\s+flaws\s+in(?!\w),literal
+CCRO-NEW-CRITICIZE-050,Criticize,Negative,subject to limitations,(?<!\w)subject\s+to\s+limitations(?!\w),literal
+CCRO-NEW-CRITICIZE-051,Criticize,Negative,cannot represent,(?<!\w)cannot\s+represent(?!\w),literal
+CCRO-NEW-CRITICIZE-052,Criticize,Negative,incapable of handling,(?<!\w)incapable\s+of\s+handling(?!\w),literal
+CCRO-NEW-CONTRAST-001,Contrast,Negative,in contrast with previous work,(?<!\w)in\s+contrast\s+with\s+previous\s+work(?!\w),literal
+CCRO-NEW-CONTRAST-002,Contrast,Negative,in contrast to earlier work,(?<!\w)in\s+contrast\s+to\s+earlier\s+work(?!\w),literal
+CCRO-NEW-CONTRAST-003,Contrast,Negative,unlike previous work,(?<!\w)unlike\s+previous\s+work(?!\w),literal
+CCRO-NEW-CONTRAST-004,Contrast,Negative,unlike prior approaches,(?<!\w)unlike\s+prior\s+approaches(?!\w),literal
+CCRO-NEW-CONTRAST-005,Contrast,Negative,unlike existing methods,(?<!\w)unlike\s+existing\s+methods(?!\w),literal
+CCRO-NEW-CONTRAST-006,Contrast,Negative,unlike earlier studies,(?<!\w)unlike\s+earlier\s+studies(?!\w),literal
+CCRO-NEW-CONTRAST-007,Contrast,Negative,unlike the methods of,(?<!\w)unlike\s+the\s+methods\s+of(?!\w),literal
+CCRO-NEW-CONTRAST-008,Contrast,Negative,our approach differs from,(?<!\w)our\s+approach\s+differs\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-009,Contrast,Negative,our method differs from,(?<!\w)our\s+method\s+differs\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-010,Contrast,Negative,our model differs from,(?<!\w)our\s+model\s+differs\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-011,Contrast,Negative,our system differs from,(?<!\w)our\s+system\s+differs\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-012,Contrast,Negative,our work differs from,(?<!\w)our\s+work\s+differs\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-013,Contrast,Negative,we differ from,(?<!\w)we\s+differ\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-014,Contrast,Negative,we differ in that,(?<!\w)we\s+differ\s+in\s+that(?!\w),literal
+CCRO-NEW-CONTRAST-015,Contrast,Negative,the main difference from,(?<!\w)the\s+main\s+difference\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-016,Contrast,Negative,an important difference from,(?<!\w)an\s+important\s+difference\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-017,Contrast,Negative,the key difference between,(?<!\w)the\s+key\s+difference\s+between(?!\w),literal
+CCRO-NEW-CONTRAST-018,Contrast,Negative,in contrast our method,(?<!\w)in\s+contrast\s+our\s+method(?!\w),literal
+CCRO-NEW-CONTRAST-019,Contrast,Negative,in contrast our approach,(?<!\w)in\s+contrast\s+our\s+approach(?!\w),literal
+CCRO-NEW-CONTRAST-020,Contrast,Negative,by contrast our approach,(?<!\w)by\s+contrast\s+our\s+approach(?!\w),literal
+CCRO-NEW-CONTRAST-021,Contrast,Negative,by contrast our method,(?<!\w)by\s+contrast\s+our\s+method(?!\w),literal
+CCRO-NEW-CONTRAST-022,Contrast,Negative,whereas our approach,(?<!\w)whereas\s+our\s+approach(?!\w),literal
+CCRO-NEW-CONTRAST-023,Contrast,Negative,whereas previous work,(?<!\w)whereas\s+previous\s+work(?!\w),literal
+CCRO-NEW-CONTRAST-024,Contrast,Negative,prior work whereas,(?<!\w)prior\s+work\s+whereas(?!\w),literal
+CCRO-NEW-CONTRAST-025,Contrast,Negative,previous methods whereas,(?<!\w)previous\s+methods\s+whereas(?!\w),literal
+CCRO-NEW-CONTRAST-026,Contrast,Negative,the approaches differ in,(?<!\w)the\s+approaches\s+differ\s+in(?!\w),literal
+CCRO-NEW-CONTRAST-027,Contrast,Negative,different from earlier studies,(?<!\w)different\s+from\s+earlier\s+studies(?!\w),literal
+CCRO-NEW-CONTRAST-028,Contrast,Negative,differs from prior work,(?<!\w)differs\s+from\s+prior\s+work(?!\w),literal
+CCRO-NEW-CONTRAST-029,Contrast,Negative,distinguishes our method from,(?<!\w)distinguishes\s+our\s+method\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-030,Contrast,Negative,our approach is distinct from,(?<!\w)our\s+approach\s+is\s+distinct\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-031,Contrast,Negative,in opposition to,(?<!\w)in\s+opposition\s+to(?!\w),literal
+CCRO-NEW-CONTRAST-032,Contrast,Negative,in contrast to the model,(?<!\w)in\s+contrast\s+to\s+the\s+model(?!\w),literal
+CCRO-NEW-CONTRAST-033,Contrast,Negative,in contrast to the method,(?<!\w)in\s+contrast\s+to\s+the\s+method(?!\w),literal
+CCRO-NEW-CONTRAST-034,Contrast,Negative,we instead propose,(?<!\w)we\s+instead\s+propose(?!\w),literal
+CCRO-NEW-CONTRAST-035,Contrast,Negative,we instead use,(?<!\w)we\s+instead\s+use(?!\w),literal
+CCRO-NEW-CONTRAST-036,Contrast,Negative,we use a different,(?<!\w)we\s+use\s+a\s+different(?!\w),literal
+CCRO-NEW-CONTRAST-037,Contrast,Negative,different from the approach of,(?<!\w)different\s+from\s+the\s+approach\s+of(?!\w),literal
+CCRO-NEW-CONTRAST-038,Contrast,Negative,our solution is different,(?<!\w)our\s+solution\s+is\s+different(?!\w),literal
+CCRO-NEW-CONTRAST-039,Contrast,Negative,relative to previous work,(?<!\w)relative\s+to\s+previous\s+work(?!\w),literal
+CCRO-NEW-CONTRAST-040,Contrast,Negative,we take a different approach,(?<!\w)we\s+take\s+a\s+different\s+approach(?!\w),literal
+CCRO-NEW-CONTRAST-041,Contrast,Negative,distinctly different from,(?<!\w)distinctly\s+different\s+from(?!\w),literal
+CCRO-NEW-CONTRAST-042,Contrast,Negative,we depart from the,(?<!\w)we\s+depart\s+from\s+the(?!\w),literal
+CCRO-NEW-CONTRAST-043,Contrast,Negative,the contrast with,(?<!\w)the\s+contrast\s+with(?!\w),literal
+CCRO-NEW-CONTRAST-044,Contrast,Negative,opposite to the findings,(?<!\w)opposite\s+to\s+the\s+findings(?!\w),literal
+CCRO-NEW-COMPARE-001,Compare,Neutral,compared with,(?<!\w)compared\s+with(?!\w),literal
+CCRO-NEW-COMPARE-002,Compare,Neutral,in comparison to,(?<!\w)in\s+comparison\s+to(?!\w),literal
+CCRO-NEW-COMPARE-003,Compare,Neutral,compare with,(?<!\w)compare\s+with(?!\w),literal
+CCRO-NEW-COMPARE-004,Compare,Neutral,compare to,(?<!\w)compare\s+to(?!\w),literal
+CCRO-NEW-COMPARE-005,Compare,Neutral,comparing with,(?<!\w)comparing\s+with(?!\w),literal
+CCRO-NEW-COMPARE-006,Compare,Neutral,comparing to,(?<!\w)comparing\s+to(?!\w),literal
+CCRO-NEW-COMPARE-007,Compare,Neutral,we compare our,(?<!\w)we\s+compare\s+our(?!\w),literal
+CCRO-NEW-COMPARE-008,Compare,Neutral,we compared our,(?<!\w)we\s+compared\s+our(?!\w),literal
+CCRO-NEW-COMPARE-009,Compare,Neutral,we compared the,(?<!\w)we\s+compared\s+the(?!\w),literal
+CCRO-NEW-COMPARE-010,Compare,Neutral,we compare the,(?<!\w)we\s+compare\s+the(?!\w),literal
+CCRO-NEW-COMPARE-011,Compare,Neutral,compared our approach,(?<!\w)compared\s+our\s+approach(?!\w),literal
+CCRO-NEW-COMPARE-012,Compare,Neutral,compared our method,(?<!\w)compared\s+our\s+method(?!\w),literal
+CCRO-NEW-COMPARE-013,Compare,Neutral,compared with the method,(?<!\w)compared\s+with\s+the\s+method(?!\w),literal
+CCRO-NEW-COMPARE-014,Compare,Neutral,compared with previous work,(?<!\w)compared\s+with\s+previous\s+work(?!\w),literal
+CCRO-NEW-COMPARE-015,Compare,Neutral,comparative analysis of,(?<!\w)comparative\s+analysis\s+of(?!\w),literal
+CCRO-NEW-COMPARE-016,Compare,Neutral,comparative study with,(?<!\w)comparative\s+study\s+with(?!\w),literal
+CCRO-NEW-COMPARE-017,Compare,Neutral,comparison between the,(?<!\w)comparison\s+between\s+the(?!\w),literal
+CCRO-NEW-COMPARE-018,Compare,Neutral,comparison of our,(?<!\w)comparison\s+of\s+our(?!\w),literal
+CCRO-NEW-COMPARE-019,Compare,Neutral,comparison with existing,(?<!\w)comparison\s+with\s+existing(?!\w),literal
+CCRO-NEW-COMPARE-020,Compare,Neutral,comparison to prior work,(?<!\w)comparison\s+to\s+prior\s+work(?!\w),literal
+CCRO-NEW-COMPARE-021,Compare,Neutral,benchmarked against,(?<!\w)benchmarked\s+against(?!\w),literal
+CCRO-NEW-COMPARE-022,Compare,Neutral,benchmarking against,(?<!\w)benchmarking\s+against(?!\w),literal
+CCRO-NEW-COMPARE-023,Compare,Neutral,compared against the baseline,(?<!\w)compared\s+against\s+the\s+baseline(?!\w),literal
+CCRO-NEW-COMPARE-024,Compare,Neutral,similar results to,(?<!\w)similar\s+results\s+to(?!\w),literal
+CCRO-NEW-COMPARE-025,Compare,Neutral,achieved similar results,(?<!\w)achieved\s+similar\s+results(?!\w),literal
+CCRO-NEW-COMPARE-026,Compare,Neutral,we obtained similar,(?<!\w)we\s+obtained\s+similar(?!\w),literal
+CCRO-NEW-COMPARE-027,Compare,Neutral,our results agree with,(?<!\w)our\s+results\s+agree\s+with(?!\w),literal
+CCRO-NEW-COMPARE-028,Compare,Neutral,similar findings were,(?<!\w)similar\s+findings\s+were(?!\w),literal
+CCRO-NEW-COMPARE-029,Compare,Neutral,closely related to,(?<!\w)closely\s+related\s+to(?!\w),literal
+CCRO-NEW-COMPARE-030,Compare,Neutral,is closely related to,(?<!\w)is\s+closely\s+related\s+to(?!\w),literal
+CCRO-NEW-COMPARE-031,Compare,Neutral,shares similarities with,(?<!\w)shares\s+similarities\s+with(?!\w),literal
+CCRO-NEW-COMPARE-032,Compare,Neutral,we observe similarities,(?<!\w)we\s+observe\s+similarities(?!\w),literal
+CCRO-NEW-COMPARE-033,Compare,Neutral,corresponds to the findings,(?<!\w)corresponds\s+to\s+the\s+findings(?!\w),literal
+CCRO-NEW-COMPARE-034,Compare,Neutral,in accordance with,(?<!\w)in\s+accordance\s+with(?!\w),literal
+CCRO-NEW-COMPARE-035,Compare,Neutral,aligns with the results,(?<!\w)aligns\s+with\s+the\s+results(?!\w),literal
+CCRO-NEW-COMPARE-036,Compare,Neutral,in agreement with previous,(?<!\w)in\s+agreement\s+with\s+previous(?!\w),literal
+CCRO-NEW-COMPARE-037,Compare,Neutral,matches the results of,(?<!\w)matches\s+the\s+results\s+of(?!\w),literal
+CCRO-NEW-COMPARE-038,Compare,Neutral,comparable results to,(?<!\w)comparable\s+results\s+to(?!\w),literal
+CCRO-NEW-COMPARE-039,Compare,Neutral,is analogous to,(?<!\w)is\s+analogous\s+to(?!\w),literal
+CCRO-NEW-COMPARE-040,Compare,Neutral,has similar performance to,(?<!\w)has\s+similar\s+performance\s+to(?!\w),literal
+CCRO-NEW-COMPARE-041,Compare,Neutral,of the same nature as,(?<!\w)of\s+the\s+same\s+nature\s+as(?!\w),literal
+CCRO-NEW-COMPARE-042,Compare,Neutral,in the same way as,(?<!\w)in\s+the\s+same\s+way\s+as(?!\w),literal
+CCRO-NEW-COMPARE-043,Compare,Neutral,the same kind of,(?<!\w)the\s+same\s+kind\s+of(?!\w),literal
+CCRO-NEW-COMPARE-044,Compare,Neutral,consistent with the results,(?<!\w)consistent\s+with\s+the\s+results(?!\w),literal
+CCRO-NEW-COMPARE-045,Compare,Neutral,as in the work of,(?<!\w)as\s+in\s+the\s+work\s+of(?!\w),literal
+CCRO-NEW-COMPARE-046,Compare,Neutral,similar to the approach,(?<!\w)similar\s+to\s+the\s+approach(?!\w),literal
+CCRO-NEW-COMPARE-047,Compare,Neutral,similar in spirit to,(?<!\w)similar\s+in\s+spirit\s+to(?!\w),literal
+CCRO-NEW-DISCUSS-001,Discuss,Neutral,prior studies have,(?<!\w)prior\s+studies\s+have(?!\w),literal
+CCRO-NEW-DISCUSS-002,Discuss,Neutral,previous studies have,(?<!\w)previous\s+studies\s+have(?!\w),literal
+CCRO-NEW-DISCUSS-003,Discuss,Neutral,prior researchers have,(?<!\w)prior\s+researchers\s+have(?!\w),literal
+CCRO-NEW-DISCUSS-004,Discuss,Neutral,previous researchers have,(?<!\w)previous\s+researchers\s+have(?!\w),literal
+CCRO-NEW-DISCUSS-005,Discuss,Neutral,earlier work examined,(?<!\w)earlier\s+work\s+examined(?!\w),literal
+CCRO-NEW-DISCUSS-006,Discuss,Neutral,earlier work explored,(?<!\w)earlier\s+work\s+explored(?!\w),literal
+CCRO-NEW-DISCUSS-007,Discuss,Neutral,earlier studies investigated,(?<!\w)earlier\s+studies\s+investigated(?!\w),literal
+CCRO-NEW-DISCUSS-008,Discuss,Neutral,recent work investigates,(?<!\w)recent\s+work\s+investigates(?!\w),literal
+CCRO-NEW-DISCUSS-009,Discuss,Neutral,recent studies examined,(?<!\w)recent\s+studies\s+examined(?!\w),literal
+CCRO-NEW-DISCUSS-010,Discuss,Neutral,several studies have shown,(?<!\w)several\s+studies\s+have\s+shown(?!\w),literal
+CCRO-NEW-DISCUSS-011,Discuss,Neutral,it has been shown by,(?<!\w)it\s+has\s+been\s+shown\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-012,Discuss,Neutral,it was shown by,(?<!\w)it\s+was\s+shown\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-013,Discuss,Neutral,it was reported by,(?<!\w)it\s+was\s+reported\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-014,Discuss,Neutral,reported in the study,(?<!\w)reported\s+in\s+the\s+study(?!\w),literal
+CCRO-NEW-DISCUSS-015,Discuss,Neutral,is reported in,(?<!\w)is\s+reported\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-016,Discuss,Neutral,as reported in,(?<!\w)as\s+reported\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-017,Discuss,Neutral,as observed by,(?<!\w)as\s+observed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-018,Discuss,Neutral,as shown by,(?<!\w)as\s+shown\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-019,Discuss,Neutral,as shown in previous work,(?<!\w)as\s+shown\s+in\s+previous\s+work(?!\w),literal
+CCRO-NEW-DISCUSS-020,Discuss,Neutral,as demonstrated by,(?<!\w)as\s+demonstrated\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-021,Discuss,Neutral,as discussed in,(?<!\w)as\s+discussed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-022,Discuss,Neutral,was first proposed in,(?<!\w)was\s+first\s+proposed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-023,Discuss,Neutral,was originally proposed in,(?<!\w)was\s+originally\s+proposed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-024,Discuss,Neutral,first introduced by,(?<!\w)first\s+introduced\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-025,Discuss,Neutral,first described by,(?<!\w)first\s+described\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-026,Discuss,Neutral,initially proposed by,(?<!\w)initially\s+proposed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-027,Discuss,Neutral,originally proposed by,(?<!\w)originally\s+proposed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-028,Discuss,Neutral,recently proposed by,(?<!\w)recently\s+proposed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-029,Discuss,Neutral,has been proposed by,(?<!\w)has\s+been\s+proposed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-030,Discuss,Neutral,has been introduced by,(?<!\w)has\s+been\s+introduced\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-031,Discuss,Neutral,was developed by,(?<!\w)was\s+developed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-032,Discuss,Neutral,were developed by,(?<!\w)were\s+developed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-033,Discuss,Neutral,have been developed by,(?<!\w)have\s+been\s+developed\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-034,Discuss,Neutral,were proposed in,(?<!\w)were\s+proposed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-035,Discuss,Neutral,was proposed in,(?<!\w)was\s+proposed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-036,Discuss,Neutral,is proposed in,(?<!\w)is\s+proposed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-037,Discuss,Neutral,have been proposed in,(?<!\w)have\s+been\s+proposed\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-038,Discuss,Neutral,was presented by,(?<!\w)was\s+presented\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-039,Discuss,Neutral,were presented by,(?<!\w)were\s+presented\s+by(?!\w),literal
+CCRO-NEW-DISCUSS-040,Discuss,Neutral,presented in the work of,(?<!\w)presented\s+in\s+the\s+work\s+of(?!\w),literal
+CCRO-NEW-DISCUSS-041,Discuss,Neutral,survey of the literature,(?<!\w)survey\s+of\s+the\s+literature(?!\w),literal
+CCRO-NEW-DISCUSS-042,Discuss,Neutral,literature survey of,(?<!\w)literature\s+survey\s+of(?!\w),literal
+CCRO-NEW-DISCUSS-043,Discuss,Neutral,review of previous work,(?<!\w)review\s+of\s+previous\s+work(?!\w),literal
+CCRO-NEW-DISCUSS-044,Discuss,Neutral,for further details see,(?<!\w)for\s+further\s+details\s+see(?!\w),literal
+CCRO-NEW-DISCUSS-045,Discuss,Neutral,see the work of,(?<!\w)see\s+the\s+work\s+of(?!\w),literal
+CCRO-NEW-DISCUSS-046,Discuss,Neutral,see the discussion in,(?<!\w)see\s+the\s+discussion\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-047,Discuss,Neutral,is widely studied,(?<!\w)is\s+widely\s+studied(?!\w),literal
+CCRO-NEW-DISCUSS-048,Discuss,Neutral,has been widely studied,(?<!\w)has\s+been\s+widely\s+studied(?!\w),literal
+CCRO-NEW-DISCUSS-049,Discuss,Neutral,has attracted attention,(?<!\w)has\s+attracted\s+attention(?!\w),literal
+CCRO-NEW-DISCUSS-050,Discuss,Neutral,has received attention,(?<!\w)has\s+received\s+attention(?!\w),literal
+CCRO-NEW-DISCUSS-051,Discuss,Neutral,many researchers have,(?<!\w)many\s+researchers\s+have(?!\w),literal
+CCRO-NEW-DISCUSS-052,Discuss,Neutral,several authors have,(?<!\w)several\s+authors\s+have(?!\w),literal
+CCRO-NEW-DISCUSS-053,Discuss,Neutral,was investigated in,(?<!\w)was\s+investigated\s+in(?!\w),literal
+CCRO-NEW-DISCUSS-054,Discuss,Neutral,have examined the,(?<!\w)have\s+examined\s+the(?!\w),literal
+CCRO-NEW-DISCUSS-055,Discuss,Neutral,was demonstrated in,(?<!\w)was\s+demonstrated\s+in(?!\w),literal
+CCRO-PAT-INCORPORATE-001,Incorporate,Positive,[STRUCTURE] current work uses a method developed by cited authors,"\b(?:we|our\s+(?:model|method|system|approach|framework))\s+(?:have\s+)?(?:adopt(?:ed)?|use(?:d)?|integrat(?:e|ed)|incorporat(?:e|ed)|employ(?:ed)?)\b[^.!?;]{0,90}\b(?:proposed|described|introduced|developed)\s+by\b",contextual_regex
+CCRO-PAT-INCORPORATE-002,Incorporate,Positive,[STRUCTURE] cited method or component incorporated,"\b(?:algorithm|model|parser|classifier|framework|technique|method)\s+(?:of|from)\s+[^.!?;]{0,70}\b(?:is|was|are|were)\s+(?:adopted|employed|integrated|incorporated|reused)\b",contextual_regex
+CCRO-PAT-INCORPORATE-003,Incorporate,Positive,[STRUCTURE] features or component taken from cited work,"\b(?:we|our\s+(?:system|method|model))\b[^.!?;]{0,70}\b(?:features|components|representation|algorithm)\s+from\s+[^.!?;]{0,60}\b(?:work|study|model|method)\b",contextual_regex
+CCRO-PAT-INCORPORATE-004,Incorporate,Positive,[STRUCTURE] current work adopts cited work,"\b(?:we|our\s+approach)\s+(?:have\s+)?(?:adopted|borrowed|incorporated|implemented|reused)\b[^.!?;]{0,70}\b(?:et\s+al\.?|\(\s*\w+[^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-PAT-EXTEND-001,Extend,Positive,[STRUCTURE] current work extends cited method,"\b(?:we|our\s+(?:work|study|method|framework|approach))\b[^.!?;]{0,55}\b(?:extend|extended|generalize|generalized|improve|improved|enhance|enhanced|refine|refined)\b[^.!?;]{0,80}\b(?:work|method|approach|model|algorithm|framework)\s+(?:of|by|from)\b",contextual_regex
+CCRO-PAT-EXTEND-002,Extend,Positive,[STRUCTURE] current work builds upon prior work,"\b(?:we|our\s+(?:model|system|work|study))\b[^.!?;]{0,65}\b(?:built?|building)\s+(?:on|upon)\s+[^.!?;]{0,90}\b(?:previous|prior|earlier|existing|work|approach|method)\b",contextual_regex
+CCRO-PAT-EXTEND-003,Extend,Positive,[STRUCTURE] extension of cited work,"\b(?:extension|generalization|improvement|refinement|adaptation)\s+of\s+[^.!?;]{0,100}\b(?:proposed|developed|introduced)\s+by\b",contextual_regex
+CCRO-PAT-EXTEND-004,Extend,Positive,[STRUCTURE] extending authors or citation,"\b(?:we|our\s+(?:work|approach))\s+(?:further\s+)?(?:extend|extended|improve|improved|generalize|generalized)\b[^.!?;]{0,75}\b(?:et\s+al\.?|\(\s*\w+[^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-PAT-BASED_ON-001,Based on,Positive,[STRUCTURE] foundational cited approach,"\b(?:we|our\s+(?:model|method|system|work|framework|approach))\b[^.!?;]{0,55}\b(?:based|grounded|founded|built)\s+(?:on|upon|in)\b[^.!?;]{0,70}\b(?:proposed|developed|described|introduced)\s+by\b",contextual_regex
+CCRO-PAT-BASED_ON-002,Based on,Positive,[STRUCTURE] foundational starting methodology,"\b(?:we|our\s+(?:work|model|approach))\b[^.!?;]{0,50}\b(?:follow|follows|following)\b[^.!?;]{0,60}\b(?:approach|framework|method|algorithm|theory)\s+(?:of|from|in|by)\b",contextual_regex
+CCRO-PAT-BASED_ON-003,Based on,Positive,[STRUCTURE] current framework founded on previous work,"\b(?:our|the\s+proposed)\s+(?:framework|method|approach|model|system)\b[^.!?;]{0,55}\b(?:based\s+on|grounded\s+in|inspired\s+by|derived\s+from)\b[^.!?;]{0,85}\b(?:prior|previous|existing|earlier|et\s+al)\b",contextual_regex
+CCRO-PAT-BASED_ON-004,Based on,Positive,[STRUCTURE] cited method is foundational,"\b(?:method|model|theory|algorithm|approach)\s+(?:proposed|described|introduced|developed)\s+by\b[^.!?;]{0,110}\b(?:basis|foundation|starting\s+point|starting\s+baseline)\b",contextual_regex
+CCRO-PAT-NEGATE-001,Negate,Negative,[STRUCTURE] refutes cited claim,"\b(?:we|our\s+(?:results|experiments|findings)|the\s+(?:evidence|results))\b[^.!?;]{0,70}\b(?:refute|refutes|refuted|falsif(?:y|ies|ied)|disprove|disproves|disproved|contradict|contradicts)\b[^.!?;]{0,90}\b(?:claim|assertion|hypothesis|conclusion|theory|result)\b",contextual_regex
+CCRO-PAT-NEGATE-002,Negate,Negative,[STRUCTURE] prior assertion declared false,"\b(?:claim|assertion|hypothesis|conclusion|theory|assumption)\s+(?:of|in|from|by)\b[^.!?;]{0,80}\b(?:is|was)\s+(?:false|wrong|incorrect|invalid|unsound|untenable)\b",contextual_regex
+CCRO-PAT-NEGATE-003,Negate,Negative,[STRUCTURE] cited claim contradicted,"\b(?:contrary|opposed)\s+to\s+[^.!?;]{0,80}\b(?:claimed|reported|asserted|concluded|predicted)\s+by\b",contextual_regex
+CCRO-PAT-CRITICIZE-001,Criticize,Negative,[STRUCTURE] fault attributed to prior methods,"\b(?:prior|previous|earlier|existing)\s+(?:work|methods?|approaches?|models?|systems?|algorithms?)\b[^.!?;]{0,65}\b(?:fail(?:ed|s)?\s+to|cannot|could\s+not|do(?:es)?\s+not|lack(?:s|ed)?|overlook(?:s|ed)?|ignore(?:s|d)?|suffer(?:s|ed)?\s+from)\b",contextual_regex
+CCRO-PAT-CRITICIZE-002,Criticize,Negative,[STRUCTURE] cited approach criticism,"\b(?:method|approach|model|system|framework|algorithm)\s+(?:of|from|by|in)\b[^.!?;]{0,90}\b(?:suffer(?:s|ed)?\s+from|lack(?:s|ed)?|fail(?:s|ed)?\s+to|cannot|does\s+not)\b",contextual_regex
+CCRO-PAT-CRITICIZE-003,Criticize,Negative,[STRUCTURE] identifies shortcoming in earlier method,"\b(?:limitation|weakness|drawback|shortcoming|flaw|problem)\s+(?:of|in|with)\b[^.!?;]{0,95}\b(?:prior|previous|existing|earlier|proposed\s+by)\b",contextual_regex
+CCRO-PAT-CRITICIZE-004,Criticize,Negative,[STRUCTURE] substantive limitation of cited work,"\b(?:has|have|with|there\s+are)\s+(?:a\s+)?(?:serious|major|significant|important)\s+(?:limitation|weakness|drawback|shortcoming)\b[^.!?;]{0,100}\b(?:method|approach|model|previous\s+work|existing\s+work)\b",contextual_regex
+CCRO-PAT-CONTRAST-001,Contrast,Negative,[STRUCTURE] explicit contrast to prior work,"\b(?:unlike|in\s+contrast\s+to|as\s+opposed\s+to)\b[^.!?;]{0,105}\b(?:previous|prior|earlier|existing|et\s+al\.?|method|approach|model|work)\b",contextual_regex
+CCRO-PAT-CONTRAST-002,Contrast,Negative,[STRUCTURE] different methodological approaches,"\b(?:whereas|while)\b[^.!?;]{0,110}\b(?:we|our\s+(?:work|system|method|model|approach)|previous|prior|earlier|existing)\b",contextual_regex
+CCRO-PAT-CONTRAST-003,Contrast,Negative,[STRUCTURE] current work differs from cited work,"\b(?:we|our\s+(?:system|approach|method|model))\b[^.!?;]{0,70}\b(?:differ|differs|different|depart|departs|diverge|diverges|contrast|contrasts)\b[^.!?;]{0,80}\b(?:prior|previous|existing|earlier|their|work|method|approach|model|et\s+al)\b",contextual_regex
+CCRO-PAT-COMPARE-001,Compare,Neutral,[STRUCTURE] explicit comparative evaluation,"\b(?:we|our\s+(?:results|method|approach|system|model))\b[^.!?;]{0,65}\b(?:compare|compared|comparing|benchmark|benchmarked)\b[^.!?;]{0,100}\b(?:against|with|to)\b",contextual_regex
+CCRO-PAT-COMPARE-002,Compare,Neutral,[STRUCTURE] similar results to previous studies,"\b(?:results|findings|performance|observations)\b[^.!?;]{0,45}\b(?:similar|comparable|consistent|in\s+agreement|in\s+line)\b[^.!?;]{0,55}\b(?:to|with|as)\b",contextual_regex
+CCRO-PAT-COMPARE-003,Compare,Neutral,[STRUCTURE] describes similarities between works,"\b(?:similarity|similarities|correspondence|agreement)\s+between\b[^.!?;]{0,120}\b(?:our|proposed|previous|prior|existing|their)\b",contextual_regex
+CCRO-PAT-DISCUSS-001,Discuss,Neutral,[STRUCTURE] descriptive bibliographic attribution,\b(?:was|were|is|are|has\s+been|have\s+been)\s+(?:first\s+|originally\s+)?(?:introduced|proposed|described|reported|studied|investigated|presented|explored|developed)\s+(?:by|in)\b,contextual_regex
+CCRO-PAT-DISCUSS-002,Discuss,Neutral,[STRUCTURE] general scholarly reference,"\b(?:for\s+(?:a\s+)?(?:more\s+)?(?:detailed\s+)?(?:discussion|description|overview|survey|review|account)|see|cf\.)\b[^.!?;]{0,60}\b(?:et\s+al\.?|\(\s*\w+[^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-PAT-DISCUSS-003,Discuss,Neutral,[STRUCTURE] describes findings/approach in cited work,"\b(?:the\s+)?(?:study|paper|article|work)\s+(?:by|of)\b[^.!?;]{0,95}\b(?:presents|describes|reports|investigates|studies|examines|proposes|surveys|discusses)\b",contextual_regex
+CCRO-AUTHOR-INCORPORATE-001,Incorporate,Positive,[STRUCTURE] citing work uses a source-linked component,"\b(?:we|our\s+(?:system|model|method|approach))\s+(?:make\s+use\s+of|use|used|employ|employed|adopt|adopted|apply|applied|implement|implemented)\b[^.!?;]{0,110}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-INCORPORATE-002,Incorporate,Positive,[STRUCTURE] citing paper operationally integrates a cited contribution,"\b(?:we|our\s+(?:system|method))\b[^.!?;]{0,70}\b(?:based\s+on\s+and\s+implement|reuse|reused|integrate|integrated)\b[^.!?;]{0,110}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-EXTEND-001,Extend,Positive,[STRUCTURE] citing authors extend referenced contribution,"\b(?:we|our\s+(?:work|approach|method|system))\b[^.!?;]{0,85}\b(?:extend|extends|extended|build(?:s|ing)?\s+upon|improve|improved|generalize|generalized|refine|refined)\b[^.!?;]{0,110}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-BASED_ON-001,Based on,Positive,[STRUCTURE] current study relies on a referenced foundation,"\b(?:we|our\s+(?:study|work|model|method|system|approach))\b[^.!?;]{0,75}\b(?:follow|follows|followed|base|based|build|built|derive|derived|start|started)\b[^.!?;]{0,110}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-BASED_ON-002,Based on,Positive,[STRUCTURE] explicit foundational methodological attribution,"\b(?:following|based\s+on|inspired\s+by|starting\s+from)\s+(?:the\s+)?(?:approach|framework|work|method|model|algorithm|formulation)?\s*(?:of|in|from|by)?\s*[^.!?;]{0,75}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-NEGATE-001,Negate,Negative,[STRUCTURE] negation attributed to a referenced claim,"\b(?:contrary|contradictory)\s+to\b[^.!?;]{0,70}\b(?:claim|hypothesis|assumption|conclusion|finding|result)\b[^.!?;]{0,85}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-CRITICIZE-001,Criticize,Negative,[STRUCTURE] critical remark targeting published work,"\b(?:although|despite|while)\b[^.!?;]{0,100}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)[^.!?;]{0,115}\b(?:limited|limitation|cannot|fails?\s+to|shortcoming|drawback|weakness)\b",contextual_regex
+CCRO-AUTHOR-CONTRAST-001,Contrast,Negative,[STRUCTURE] explicitly distinguishes approach from cited work,"\b(?:unlike|contrary\s+to|in\s+contrast\s+to)\b[^.!?;]{0,100}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-CONTRAST-002,Contrast,Negative,[STRUCTURE] current approach contrasted with cited study,"\b(?:we|our\s+(?:method|approach|results|system))\b[^.!?;]{0,80}\b(?:different|differs?|contrasts?|diverges?|departs?)\b[^.!?;]{0,105}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-COMPARE-001,Compare,Neutral,[STRUCTURE] direct comparison between citing and cited work,"\b(?:we|our\s+(?:method|approach|performance|results))\b[^.!?;]{0,80}\b(?:compar(?:e|ed|ing)|benchmarked?)\b[^.!?;]{0,100}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-COMPARE-002,Compare,Neutral,[STRUCTURE] similarity assertion attached to reference,"\b(?:similar|comparable|consistent|agreement)\b[^.!?;]{0,90}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-DISCUSS-001,Discuss,Neutral,[STRUCTURE] author-year work described in text,"\b[A-Z][a-z]{2,}(?:\s+(?:and|&)\s+[A-Z][a-z]{2,})?\s*\(\s*(?:19|20)\d{2}[a-z]?\s*\)\s+(?:proposed|introduced|described|showed|show|reported|developed|investigated|studied|presented|explored|demonstrated|observed|argued|suggested|used|employed|examined|extended)\b",contextual_regex
+CCRO-AUTHOR-DISCUSS-002,Discuss,Neutral,[STRUCTURE] author et al year descriptive attribution,"\b[A-Z][a-z]{2,}\s+et\s+al\.?\s*\(?\s*(?:19|20)\d{2}[a-z]?\s*\)?\s+(?:proposed|introduced|showed|found|reported|developed|studied|investigated|presented|suggested|explored)\b",contextual_regex
+CCRO-AUTHOR-DISCUSS-003,Discuss,Neutral,[STRUCTURE] descriptive as reported in cited work,"\b(?:as|as\s+also)\s+(?:shown|presented|proposed|explored|investigated|noted|reported|observed|described|discussed)\s+(?:by|in)\b[^.!?;]{0,85}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex
+CCRO-AUTHOR-DISCUSS-004,Discuss,Neutral,[STRUCTURE] general background citation examples,"\b(?:papers?|studies|approaches|methods)\s+(?:such\s+as|including)\b[^.!?;]{0,105}\b(?:et\s+al\.?|\([^)]*\b(?:19|20)\d{2}\b)",contextual_regex

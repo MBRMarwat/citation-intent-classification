@@ -1,0 +1,10 @@
+CCRO_Class,Polarity,Operational_Definition
+Incorporate,Positive,Citing work adopts or integrates an element of the cited work
+Extend,Positive,Citing work extends or develops the cited work
+Based on,Positive,Citing work explicitly builds on the cited work
+Negate,Negative,Citing work rejects or negates a cited claim
+Criticize,Negative,Citing work identifies a limitation or problem
+Contrast,Negative,Citing work contrasts its position or result with the cited work
+Compare,Neutral,Citing work compares entities methods or results
+Discuss,Neutral,Citing work mentions or discusses the cited work without another coded relation
+

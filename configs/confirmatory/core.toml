@@ -1,0 +1,52 @@
+[data]
+source_path = "data/raw/citation_consensus.csv"
+dataset_path = "data/processed/experiment_dataset.csv"
+dictionary_path = "resources/ccro/dictionary.csv"
+dictionary_provenance_path = "resources/ccro/dictionary_provenance.csv"
+splits_path = "data/splits/outer_inner_splits.csv"
+
+[experiment]
+output_root = "runs/revision/confirmatory"
+seeds = [42, 123]
+outer_folds = 5
+inner_validation_fraction = 0.15
+conditions = ["scibert", "concat_ccro", "gated_ccro", "gated_lexical"]
+primary_loss = "class_weight"
+# Loss is selected independently within each outer fold and shared by its four conditions.
+loss_selection = "nested_pilot"
+save_model_checkpoints = true
+attribution_steps = 16
+
+[model]
+checkpoint = "allenai/scibert_scivocab_uncased"
+use_safetensors = true
+local_files_only = true
+weights_revision = "7455e7e122a25ed9e2ddb583f08e2de175bfcae7"
+max_length = 192
+explicit_dim = 8
+explicit_hidden_dim = 128
+dropout = 0.10
+ontology_relation_strength = 0.25
+
+[training]
+learning_rate = 2.0e-5
+weight_decay = 0.01
+warmup_ratio = 0.10
+max_epochs = 6
+early_stopping_patience = 2
+train_batch_size = 2
+eval_batch_size = 8
+gradient_accumulation_steps = 8
+max_grad_norm = 1.0
+mixed_precision = true
+gradient_checkpointing = true
+num_workers = 0
+require_cuda = true
+
+[lexical_control]
+cue_budget = 611
+candidate_max_features = 20000
+ngram_min = 1
+ngram_max = 3
+min_df = 2
+
